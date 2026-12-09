@@ -34,6 +34,11 @@
       "url": "https://math-examples.github.io/StripESM/",
       "title": "ESM剥离",
       "group": "开发"
+    },
+    {
+      "url": "https://math-examples.github.io/TextQR/",
+      "title": "QR码",
+      "group": "工具"
     }
   ]
 }
