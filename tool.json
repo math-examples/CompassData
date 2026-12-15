@@ -1,0 +1,64 @@
+{
+  "links": [
+    {
+      "url": "https://www.blockaway.com/",
+      "title": "Blockaway",
+      "group": "网页代理(不安全)"
+    },
+    {
+      "url": "https://coproxy.io/tools/free-web-proxy/",
+      "title": "coproxy",
+      "group": "网页代理(不安全)"
+    },
+    {
+      "url": "https://math-examples.github.io/text-replacer",
+      "title": "文本替换",
+      "group": "工具"
+    },
+    {
+      "url": "https://math-examples.github.io/TextMerger",
+      "title": "文本合并",
+      "group": "工具"
+    },
+    {
+      "url": "https://math-examples.github.io/Linklet",
+      "title": "文本提取链接",
+      "group": "工具"
+    },
+    {
+      "url": "https://math-examples.github.io/txt2pdf/",
+      "title": "txt2pdf",
+      "group": "工具"
+    },
+    {
+      "url": "https://math-examples.github.io/StripESM/",
+      "title": "ESM剥离",
+      "group": "开发"
+    },
+    {
+      "url": "https://math-examples.github.io/LocalDrop/",
+      "title": "文件传送",
+      "group": "常用"
+    },
+    {
+      "url": "https://math-examples.github.io/TextQR/",
+      "title": "QR码",
+      "group": "常用"
+    },
+    {
+      "url": "https://math-examples.github.io/ToneChat/",
+      "title": "声语",
+      "group": "常用"
+    },
+    {
+      "url": "https://math-examples.github.io/LocalChat/",
+      "title": "近语",
+      "group": "常用"
+    },
+    {
+      "url": "https://math-examples.github.io/Duck.aiViewer/",
+      "title": "Duck.ai离线查看",
+      "group": "AI对话"
+    }
+  ]
+}
