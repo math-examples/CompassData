@@ -1,0 +1,29 @@
+{
+  "links": [
+    {
+      "url": "https://gu.sina.cn/quotes/fx/USDCNY",
+      "title": "美元人民币·新浪",
+      "group": "汇率"
+    },
+    {
+      "url": "https://gu.sina.cn/quotes/fx/DINIW",
+      "title": "美元指数·新浪",
+      "group": "汇率"
+    },
+    {
+      "url": "https://www.cnfin.com/quote/index.html",
+      "title": "美元人民币·金融信息网",
+      "group": "汇率"
+    },
+    {
+      "url": "https://www.chinamoney.com.cn/chinese/bkccpr/",
+      "title": "人民币中间价·中国货币网",
+      "group": "汇率"
+    },
+    {
+      "url": "https://quote.eastmoney.com/center/whsc.html",
+      "title": "外汇总览·东财",
+      "group": "汇率"
+    }
+  ]
+}
